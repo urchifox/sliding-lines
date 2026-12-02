@@ -1,5 +1,10 @@
 # Sliding Lines
 
+[![Tests & badges](https://github.com/urchifox/sliding-lines/actions/workflows/badges.yml/badge.svg?branch=main)](https://github.com/urchifox/sliding-lines/actions/workflows/badges.yml)
+![Tests](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/urchifox/ef4dfa7fecb165745e44ed9ee23adc9b/raw/tests.json)
+![Coverage lines](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/urchifox/ef4dfa7fecb165745e44ed9ee23adc9b/raw/lines.json)
+![Coverage branches](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/urchifox/ef4dfa7fecb165745e44ed9ee23adc9b/raw/branches.json)
+
 A minimalist "15 Puzzle" game created as a training project to deepen practical experience with React and Redux Toolkit.
 
 ## Styling Approach
